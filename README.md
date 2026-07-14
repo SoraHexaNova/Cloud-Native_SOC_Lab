@@ -23,6 +23,7 @@ Deployed a cloud-based honeypot environment on Microsoft Azure to capture, inges
 ## 📈 Visualizing Attacks
 Below is the attack map generated from the honeypot data. The map aggregates "Failed password" and "Invalid user" attempts, geolocating attacker IPs to identify global attack patterns.
 
+Marker Size is proportional to the number of detected attacks originating from IP addresses geolocated to each country
 <img width="1486" height="520" alt="image" src="https://github.com/user-attachments/assets/0111f3f7-bf28-458e-9f1d-80c32358f3db" />
 
 <img width="1383" height="728" alt="image" src="https://github.com/user-attachments/assets/0a4e2544-342c-4472-ab7f-2273af87fb3a" />
