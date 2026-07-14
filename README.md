@@ -25,6 +25,7 @@ Below is the attack map generated from the honeypot data. The map aggregates "Fa
 
 <img width="1486" height="520" alt="image" src="https://github.com/user-attachments/assets/0111f3f7-bf28-458e-9f1d-80c32358f3db" />
 
+<img width="1383" height="728" alt="image" src="https://github.com/user-attachments/assets/0a4e2544-342c-4472-ab7f-2273af87fb3a" />
 
 
 ## 🛠️ Technical Challenges & Solutions
