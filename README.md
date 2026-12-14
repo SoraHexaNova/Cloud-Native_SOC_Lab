@@ -41,7 +41,7 @@ Marker Size is proportional to the number of detected attacks originating from I
 ## ⚠️ Security Disclaimer
 This project was conducted in a controlled lab environment. The virtual machine was intentionally left vulnerable to capture attack data and should never be exposed to the internet in a production environment.
 
-## TODO
+## TODO (one day)
 - Implement automated alerts to trigger notifications upon high-volume brute-force attempts.
 - Integrate Azure Network Watcher to analyze incoming traffic flow logs for deeper network threat intelligence.
 - SOAR Automation Playbooks
